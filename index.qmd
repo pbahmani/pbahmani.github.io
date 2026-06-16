@@ -1,0 +1,15 @@
+---
+title: "Peyman Bahmani"
+subtitle: "Mathematics undergraduate"
+about:
+  template: trestles      # clean two-column layout
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/pbahmani
+    - icon: envelope
+      text: Email
+      href: peyman.bahmani.06@gmail.com
+---
+
+This is my personal blog: A place for projects, problems, and ideas I find worth writing down.

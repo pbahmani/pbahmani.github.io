@@ -1,0 +1,7 @@
+---
+title: "About"
+---
+
+I'm a math undergraduate with a growing interest in optimization, geometry, and automata theory. I enjoy exploring everything from pure mathematical reasoning to modeling/coding projects, and I'm always looking for better ways to present complex ideas simply. This blog is my space to document what I'm learning and what I'm working on.
+
+**Contact:** peyman.bahmani.06@gmail.com

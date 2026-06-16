@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Peyman Bahmani"
+  site-url: "https://pbahmani.github.io"
+  description: "Notes on math, cs, logic, and ideas."
+  navbar:
+    left:
+      - text: "Posts"
+        href: posts/index.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Notes"
+        href: notes.qmd
+      - text: "About"
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/pbahmani
+
+bibliography: references.bib
+csl: american-mathematical-society-label.csl
+
+format:
+  html:
+    theme: cosmo
+    highlight-style: github
+    mainfont: "Georgia"
+    monofont: "Fira Code"
+    toc: true
+    number-sections: false
+    math: mathjax
+    css: styles.css
+
+
+

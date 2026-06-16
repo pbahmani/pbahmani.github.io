@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A curated list of things I’ve built or contributed to."
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes & Curiosities",
+    "section": "",
+    "text": "Short observations, interesting problems, or things I’m reading."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m a math undergraduate with a growing interest in optimization, geometry, and automata theory. I enjoy exploring everything from pure mathematical reasoning to modeling/coding projects, and I’m always looking for better ways to present complex ideas simply. This blog is my space to document what I’m learning and what I’m working on.\nContact: peyman.bahmani.06@gmail.com"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Peyman Bahmani",
+    "section": "",
+    "text": "This is my personal blog: A place for projects, problems, and ideas I find worth writing down."
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Posts",
+    "section": "",
+    "text": "No matching items"
+  }
+]

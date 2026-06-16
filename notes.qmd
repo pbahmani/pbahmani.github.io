@@ -1,0 +1,5 @@
+---
+title: "Notes & Curiosities"
+---
+
+Short observations, interesting problems, or things I'm reading.
